@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Payroll-4.1")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+77b03073469b83ef01c2f99158c5c5b1ce51287f")]
 [assembly: System.Reflection.AssemblyProductAttribute("Payroll-4.1")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Payroll-4.1")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
