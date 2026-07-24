@@ -21,7 +21,6 @@ class Program
         Console.ReadLine();
     }
 
-    // Employee ID entered as a string
     static void CalculatePay(string employeeId, double payRate, double hoursWorked)
     {
         double pay = payRate * hoursWorked;
@@ -32,7 +31,6 @@ class Program
         Console.WriteLine($"Gross Pay: {pay:C}");
     }
 
-    // Employee ID entered as a number
     static void CalculatePay(double employeeId, double payRate, double hoursWorked)
     {
         double pay = payRate * hoursWorked;
